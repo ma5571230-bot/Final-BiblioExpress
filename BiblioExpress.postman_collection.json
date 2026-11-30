@@ -1,0 +1,122 @@
+{
+  "info": {
+    "_postman_id": "65c2838f-dd36-40c0-9c36-6fdb8c064db6",
+    "name": "BiblioExpress",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55133056",
+    "_collection_link": "https://go.postman.co/collection/55133056-65c2838f-dd36-40c0-9c36-6fdb8c064db6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Ver materiales",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/materiales/disponibles",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "materiales",
+            "disponibles"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Prestar",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"socioId\": 2,\r\n  \"codigoMaterial\": \"L1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/prestamos/prestar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "prestamos",
+            "prestar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Devolver y Multa",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"socioId\": 1,\r\n  \"codigoMaterial\": \"L2\",\r\n  \"diasAtraso\": 5,\r\n  \"tipoMulta\": \"FinDeSemana\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/prestamos/devolver",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "prestamos",
+            "devolver"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DNI duplicado",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "[\r\n  \"30111222\",\r\n  \"30222333\",\r\n  \"30111222\",\r\n  \"30333444\"\r\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/socios/depurar-duplicados",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "socios",
+            "depurar-duplicados"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

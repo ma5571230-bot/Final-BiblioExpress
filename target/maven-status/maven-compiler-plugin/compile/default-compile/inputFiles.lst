@@ -1,0 +1,17 @@
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\BiblioExpressApplication.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\controller\BibliotecaController.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\dto\DevolucionRequest.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\dto\DevolucionResponse.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\dto\MaterialResponse.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\dto\PrestamoRequest.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\Libro.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\Material.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\MultaCampania.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\MultaFinDeSemana.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\MultaNormal.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\MultaStrategy.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\Revista.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\Socio.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\SocioPremium.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\model\SocioRegular.java
+C:\Users\ma557\OneDrive\Desktop\Prog3\BiblioExpress\src\main\java\com\biblioexpress\service\BibliotecaService.java
