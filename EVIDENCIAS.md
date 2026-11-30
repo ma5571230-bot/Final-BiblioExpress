@@ -25,7 +25,9 @@ Colección exportada en `postman/BiblioExpress.postman_collection.json`:
 | `POST` --> `/api/prestamos/devolver` --> Registrar devolución y calcular multa (`diasAtraso`, `tipoMulta`)  --> `200 OK` con detalle de devolución y multa  
 | `POST`  --> `/api/socios/depurar-duplicados`  --> Eliminar DNIs repetidos de una lista  --> `200 OK` con lista sin duplicados  
 
+
 > **Nota técnica:** al probar rutas `POST` desde el navegador se produce `405 Method Not Allowed` porque el navegador envía `GET` por defecto; por eso las pruebas `POST` se realizan desde Postman con `Body -> raw -> JSON`.
+> **Nota técnica 2:** Al enviar un socioId/CodigoMaterial inexistente, el servicio lanzó `IllegalArgumentException("Socio o material inexistente")`, pero Spring Boot respondió con un `500 Internal Server Error` genérico sin mostrar el mensaje en el JSON porque, sin un manejador de excepciones `(@RestControllerAdvice)`, trata esa excepción como error interno y oculta su detalle.
 
 ## 4. Checklist de Entrega
 - [ ] `pom.xml` en la raíz del proyecto y compilación limpia con `mvn spring-boot:run`.
